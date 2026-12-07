@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="goldDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC233"/>
+      <stop offset="1" stop-color="#E5820C"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <circle cx="36" cy="78" r="15" fill="url(#gold)"/>
+    <circle cx="128" cy="48" r="15" fill="url(#gold)"/>
+    <circle cx="220" cy="78" r="15" fill="url(#gold)"/>
+    <path d="M50.9 100.2 L76.7 125 Q84 132 89.1 123.3 L121.1 69.6 Q128 58 134.9 69.6 L166.9 123.3 Q172 132 179.3 125 L205.1 100.2 Q222 84 218.6 107.2 L207.3 183.5 Q206 192 197.4 192 L58.6 192 Q50 192 48.7 183.5 L37.4 107.2 Q34 84 50.9 100.2Z" fill="url(#gold)"/>
+    <rect x="42" y="180" width="172" height="46" rx="14" fill="url(#goldDeep)"/>
+  </g>
+  <!-- jewels -->
+  <g stroke="#1B1240" stroke-width="6">
+    <circle cx="128" cy="203" r="12" fill="#FF4D5E"/>
+    <circle cx="82" cy="203" r="9" fill="#3D8BFF"/>
+    <circle cx="174" cy="203" r="9" fill="#4CD964"/>
+    <path d="M128 128 L144 148 L128 168 L112 148Z" fill="#FF6FCF" stroke-linejoin="round"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.8">
+    <circle cx="124" cy="199" r="4"/><circle cx="79" cy="200" r="3"/><circle cx="171" cy="200" r="3"/>
+    <path d="M128 134 L120 148 H128Z"/>
+  </g>
+  <!-- gloss -->
+  <path d="M54 112 L74 132 C78 136 72 142 68 138 L50 120 C46 116 50 108 54 112Z" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="31" cy="73" r="5" fill="#FFFFFF" opacity="0.7"/><circle cx="123" cy="43" r="5" fill="#FFFFFF" opacity="0.7"/><circle cx="215" cy="73" r="5" fill="#FFFFFF" opacity="0.7"/>
+  <rect x="54" y="187" width="40" height="7" rx="3.5" fill="#FFFFFF" opacity="0.5"/>
+</svg>

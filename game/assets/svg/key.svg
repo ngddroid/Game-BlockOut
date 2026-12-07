@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(128 130) scale(1.1) rotate(-40) translate(-122 -134)">
+    <g fill="#1B1240" stroke="#1B1240" stroke-width="22" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M26 128 A44 44 0 1 0 114 128 A44 44 0 1 0 26 128Z M53 128 A17 17 0 1 1 87 128 A17 17 0 1 1 53 128Z"/>
+      <rect x="104" y="113" width="110" height="30" rx="10"/>
+      <rect x="166" y="134" width="22" height="32" rx="6"/>
+      <rect x="192" y="134" width="22" height="24" rx="6"/>
+    </g>
+    <g fill="url(#gold)">
+      <path fill-rule="evenodd" d="M26 128 A44 44 0 1 0 114 128 A44 44 0 1 0 26 128Z M53 128 A17 17 0 1 1 87 128 A17 17 0 1 1 53 128Z"/>
+      <rect x="104" y="113" width="110" height="30" rx="10"/>
+      <rect x="166" y="134" width="22" height="32" rx="6"/>
+      <rect x="192" y="134" width="22" height="24" rx="6"/>
+    </g>
+    <path d="M112 143 H214" stroke="#E5820C" stroke-width="5" opacity="0.6"/>
+    <path d="M36 112 A36 36 0 0 1 70 90" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+    <rect x="118" y="119" width="70" height="8" rx="3.5" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+</svg>

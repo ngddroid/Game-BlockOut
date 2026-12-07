@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3B0"/>
+      <stop offset="1" stop-color="#FFD84D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M140.6 50.3 L159.5 89.8 Q160.9 92.7 164.1 93.1 L207.5 98.9 Q236.4 102.8 215.3 122.9 L183.6 153.1 Q181.3 155.3 181.8 158.5 L189.7 201.5 Q195 230.2 169.3 216.3 L130.9 195.5 Q128 194 125.1 195.5 L86.7 216.3 Q61 230.2 66.3 201.5 L74.2 158.5 Q74.7 155.3 72.4 153.1 L40.7 122.9 Q19.6 102.8 48.5 98.9 L91.9 93.1 Q95.1 92.7 96.5 89.8 L115.4 50.3 Q128 24 140.6 50.3Z" fill="url(#gold)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M135.2 82.9 L146.4 106.3 Q147.1 107.7 148.7 107.9 L174.3 111.4 Q190.9 113.6 178.8 125.1 L160.1 142.9 Q158.9 144 159.2 145.6 L163.9 171.1 Q166.9 187.5 152.2 179.6 L129.4 167.3 Q128 166.5 126.6 167.3 L103.8 179.6 Q89.1 187.5 92.1 171.1 L96.8 145.6 Q97.1 144 95.9 142.9 L77.2 125.1 Q65.1 113.6 81.7 111.4 L107.3 107.9 Q108.9 107.7 109.6 106.3 L120.8 82.9 Q128 67.9 135.2 82.9Z" fill="url(#core)" opacity="0.8"/>
+  <path d="M118 58 C122 50 130 48 128 58 L114 88 C110 96 98 98 102 90Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M50 108 L86 104 C92 104 92 110 86 112 L58 118 C48 120 42 110 50 108Z" fill="#FFFFFF" opacity="0.5"/>
+</svg>

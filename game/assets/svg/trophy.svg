@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="goldDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC233"/>
+      <stop offset="1" stop-color="#E5820C"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B57CFF"/>
+      <stop offset="1" stop-color="#6B2FD6"/>
+    </linearGradient>
+  </defs>
+  <!-- handles -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M70 60 C26 56 22 118 76 124" stroke="#1B1240" stroke-width="36"/>
+    <path d="M186 60 C230 56 234 118 180 124" stroke="#1B1240" stroke-width="36"/>
+    <path d="M70 60 C26 56 22 118 76 124" stroke="#FFC233" stroke-width="14"/>
+    <path d="M186 60 C230 56 234 118 180 124" stroke="#FFC233" stroke-width="14"/>
+  </g>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <!-- stem -->
+    <path d="M110 150 H146 L152 186 H104Z" fill="url(#goldDeep)"/>
+    <!-- plinth -->
+    <rect x="58" y="196" width="140" height="38" rx="12" fill="url(#base)"/>
+    <rect x="80" y="178" width="96" height="26" rx="9" fill="url(#gold)"/>
+    <!-- cup -->
+    <path d="M60 30 H196 V70 C196 124 166 158 128 158 C90 158 60 124 60 70Z" fill="url(#gold)"/>
+  </g>
+  <!-- cup star emboss -->
+  <path d="M128 60 L137 80 L158 82 L142 96 L147 117 L128 106 L109 117 L114 96 L98 82 L119 80Z" fill="#E5820C" stroke="#E5820C" stroke-width="5" stroke-linejoin="round" transform="translate(0 4)"/>
+  <path d="M128 60 L137 80 L158 82 L142 96 L147 117 L128 106 L109 117 L114 96 L98 82 L119 80Z" fill="#FFF3B0" stroke="#FFF3B0" stroke-width="5" stroke-linejoin="round"/>
+  <!-- rim line -->
+  <path d="M66 44 H190" stroke="#E5820C" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- gloss -->
+  <path d="M74 54 C74 92 84 118 102 136 C108 142 100 148 94 142 C76 124 66 98 66 58 C66 48 74 46 74 54Z" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="70" y="203" width="36" height="8" rx="4" fill="#FFFFFF" opacity="0.45"/>
+</svg>

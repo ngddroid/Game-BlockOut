@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.45" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="goldIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFA21F"/>
+      <stop offset="1" stop-color="#FFD84D"/>
+    </linearGradient>
+    <linearGradient id="emboss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6C2"/>
+      <stop offset="1" stop-color="#FFD84D"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="128" cy="128" r="101"/></clipPath>
+  </defs>
+  <!-- rim -->
+  <circle cx="128" cy="128" r="106" fill="url(#gold)" stroke="#1B1240" stroke-width="11"/>
+  <!-- bottom rim shade -->
+  <g clip-path="url(#disc)">
+    <path fill-rule="evenodd" d="M27 128 A101 101 0 1 0 229 128 A101 101 0 1 0 27 128Z M27 114 A101 101 0 1 0 229 114 A101 101 0 1 0 27 114Z" fill="#D9700A" opacity="0.35"/>
+  </g>
+  <!-- inset face -->
+  <circle cx="128" cy="128" r="78" fill="url(#goldIn)" stroke="#E07F0B" stroke-width="7"/>
+  <!-- embossed cubie mark -->
+  <rect x="94" y="100" width="68" height="64" rx="20" fill="#E0780A"/>
+  <rect x="94" y="92" width="68" height="64" rx="20" fill="url(#emboss)" stroke="#E07F0B" stroke-width="5"/>
+  <ellipse cx="114" cy="122" rx="7" ry="9" fill="#E07F0B"/>
+  <ellipse cx="142" cy="122" rx="7" ry="9" fill="#E07F0B"/>
+  <!-- gloss -->
+  <path d="M46 112 C48 76 76 46 112 40 C124 38 128 48 118 52 C88 60 66 82 60 112 C58 124 46 124 46 112Z" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="56" cy="136" r="6" fill="#FFFFFF" opacity="0.55"/>
+</svg>

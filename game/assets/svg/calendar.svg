@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCD3F2"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7682"/>
+      <stop offset="0.5" stop-color="#FF4D5E"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F5FC"/>
+      <stop offset="1" stop-color="#7C87A8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="44" width="200" height="188" rx="26" fill="url(#paper)" stroke="#1B1240" stroke-width="11"/>
+  <path d="M28 104 V70 Q28 44 54 44 H202 Q228 44 228 70 V104Z" fill="url(#red)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <!-- binder holes + rings -->
+  <circle cx="84" cy="74" r="9" fill="#8F1C2A"/>
+  <circle cx="172" cy="74" r="9" fill="#8F1C2A"/>
+  <g stroke="#1B1240" stroke-width="9">
+    <rect x="74" y="22" width="20" height="56" rx="10" fill="url(#metal)"/>
+    <rect x="162" y="22" width="20" height="56" rx="10" fill="url(#metal)"/>
+  </g>
+  <!-- day grid -->
+  <g fill="#CFC5EE">
+    <rect x="46" y="122" width="44" height="40" rx="11"/>
+    <rect x="106" y="122" width="44" height="40" rx="11"/>
+    <rect x="46" y="178" width="44" height="40" rx="11"/>
+    <rect x="106" y="178" width="44" height="40" rx="11"/>
+    <rect x="166" y="178" width="44" height="40" rx="11"/>
+  </g>
+  <rect x="164" y="118" width="48" height="46" rx="12" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+  <path d="M188 126 L192.5 135.5 L203 136.8 L195.3 144 L197.3 154.4 L188 149.3 L178.7 154.4 L180.7 144 L173 136.8 L183.5 135.5Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <!-- gloss -->
+  <rect x="40" y="54" width="26" height="9" rx="4.5" fill="#FFFFFF" opacity="0.55"/>
+  <rect x="38" y="116" width="9" height="70" rx="4.5" fill="#FFFFFF" opacity="0.8"/>
+</svg>

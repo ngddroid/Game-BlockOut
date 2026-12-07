@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7DEB8F"/>
+      <stop offset="0.5" stop-color="#4CD964"/>
+      <stop offset="1" stop-color="#24A148"/>
+    </linearGradient>
+  </defs>
+  <!-- shackle, lifted open -->
+  <path d="M82 130 V80 A46 46 0 0 1 174 80 V82" fill="none" stroke="#1B1240" stroke-width="40" stroke-linecap="round"/>
+  <path d="M82 130 V80 A46 46 0 0 1 174 80 V82" fill="none" stroke="#9AA4C2" stroke-width="20" stroke-linecap="round"/>
+  <path d="M78 86 A50 50 0 0 1 116 36" fill="none" stroke="#E9EDF8" stroke-width="7" stroke-linecap="round"/>
+  <!-- body -->
+  <rect x="42" y="116" width="172" height="118" rx="28" fill="url(#mint)" stroke="#1B1240" stroke-width="11"/>
+  <!-- keyhole -->
+  <path d="M128 148 A18 18 0 0 1 138 181 L142 204 Q143 210 137 210 H119 Q113 210 114 204 L118 181 A18 18 0 0 1 128 148Z" fill="#1B1240"/>
+  <!-- gloss -->
+  <rect x="58" y="130" width="64" height="11" rx="5.5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="56" y="152" width="11" height="40" rx="5.5" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M56 214 H200" stroke="#1E8A3C" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+</svg>

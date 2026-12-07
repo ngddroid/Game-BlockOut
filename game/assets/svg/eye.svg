@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCD3F2"/>
+    </linearGradient>
+    <clipPath id="almond"><path d="M20 128 C60 40 196 40 236 128 C196 216 60 216 20 128Z"/></clipPath>
+  </defs>
+  <path d="M20 128 C60 40 196 40 236 128 C196 216 60 216 20 128Z" fill="url(#white)"/>
+  <g clip-path="url(#almond)">
+    <!-- rainbow iris -->
+    <g stroke="#1B1240" stroke-width="3" stroke-linejoin="round" transform="translate(128 128) scale(1.2) translate(-128 -128)">
+      <path d="M128 128 L128 84 A44 44 0 0 1 166.1 106Z" fill="#FF4D5E"/>
+      <path d="M128 128 L166.1 106 A44 44 0 0 1 166.1 150Z" fill="#FF9F1C"/>
+      <path d="M128 128 L166.1 150 A44 44 0 0 1 128 172Z" fill="#FFD84D"/>
+      <path d="M128 128 L128 172 A44 44 0 0 1 89.9 150Z" fill="#4CD964"/>
+      <path d="M128 128 L89.9 150 A44 44 0 0 1 89.9 106Z" fill="#3D8BFF"/>
+      <path d="M128 128 L89.9 106 A44 44 0 0 1 128 84Z" fill="#A35BFF"/>
+    </g>
+    <circle cx="128" cy="128" r="53" fill="none" stroke="#1B1240" stroke-width="8"/>
+    <circle cx="128" cy="128" r="23" fill="#1B1240"/>
+    <!-- upper lid shade -->
+    <path d="M10 128 C60 28 196 28 246 128 C196 62 60 62 10 128Z" fill="#B9AEDD" opacity="0.6"/>
+  </g>
+  <path d="M20 128 C60 40 196 40 236 128 C196 216 60 216 20 128Z" fill="none" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <circle cx="114" cy="113" r="10" fill="#FFFFFF"/>
+  <circle cx="142" cy="142" r="5" fill="#FFFFFF" opacity="0.9"/>
+  <!-- lashes -->
+  <path d="M62 76 L50 58 M128 62 V38 M194 76 L206 58" stroke="#1B1240" stroke-width="11" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4AE72"/>
+      <stop offset="0.5" stop-color="#C98A4B"/>
+      <stop offset="1" stop-color="#8A5A2B"/>
+    </linearGradient>
+  </defs>
+  <!-- board -->
+  <path d="M126 24 C190 22 236 62 236 116 C236 156 214 176 190 172 C168 168 156 180 164 200 C172 222 156 236 124 236 C62 236 20 192 20 130 C20 70 64 26 126 24Z" fill="url(#wood)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <!-- thumb hole -->
+  <ellipse cx="150" cy="146" rx="17" ry="15" fill="#6E4520" stroke="#1B1240" stroke-width="8"/>
+  <!-- inner rim highlight -->
+  <path d="M40 132 C40 80 76 44 126 42" fill="none" stroke="#F5CB96" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+  <!-- paint blobs -->
+  <g stroke="#1B1240" stroke-width="7">
+    <circle cx="80" cy="84" r="21" fill="#FF4D5E"/>
+    <circle cx="132" cy="64" r="21" fill="#FFD84D"/>
+    <circle cx="186" cy="86" r="21" fill="#3D8BFF"/>
+    <circle cx="66" cy="140" r="21" fill="#4CD964"/>
+    <circle cx="98" cy="192" r="21" fill="#FF6FCF"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.7">
+    <circle cx="73" cy="77" r="6"/>
+    <circle cx="125" cy="57" r="6"/>
+    <circle cx="179" cy="79" r="6"/>
+    <circle cx="59" cy="133" r="6"/>
+    <circle cx="91" cy="185" r="6"/>
+  </g>
+  <!-- bottom shade -->
+  <path d="M42 176 C56 206 86 224 122 226 C140 227 152 224 156 216 C130 220 82 214 42 176Z" fill="#6E4520" opacity="0.35"/>
+</svg>

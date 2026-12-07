@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="paperA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6DA"/>
+      <stop offset="1" stop-color="#F5D79A"/>
+    </linearGradient>
+    <linearGradient id="paperB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2DBA6"/>
+      <stop offset="1" stop-color="#D9B472"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7682"/>
+      <stop offset="0.5" stop-color="#FF4D5E"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <path d="M22 92 L90 70 V226 L22 230Z" fill="url(#paperA)"/>
+    <path d="M90 70 L164 92 V230 L90 226Z" fill="url(#paperB)"/>
+    <path d="M164 92 L234 70 V222 L164 230Z" fill="url(#paperA)"/>
+  </g>
+  <!-- land blobs -->
+  <path d="M34 120 C50 108 70 114 78 126 C84 138 70 150 56 146 C42 142 28 132 34 120Z" fill="#4CD964" opacity="0.75"/>
+  <path d="M176 176 C190 164 214 168 220 182 C224 196 208 206 192 202 C178 198 168 188 176 176Z" fill="#4CD964" opacity="0.75"/>
+  <path d="M102 150 C112 142 130 146 134 156 C138 168 122 174 110 170 C100 166 96 158 102 150Z" fill="#3D8BFF" opacity="0.45"/>
+  <!-- route -->
+  <path d="M44 204 C70 196 76 172 104 176 C130 180 140 204 170 196" fill="none" stroke="#D62839" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <!-- X mark -->
+  <path d="M190 128 L206 144 M206 128 L190 144" stroke="#D62839" stroke-width="7" stroke-linecap="round"/>
+  <!-- pin -->
+  <path d="M128 168 C110 140 90 120 90 92 C90 66 108 48 128 48 C148 48 166 66 166 92 C166 120 146 140 128 168Z" fill="url(#red)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <circle cx="128" cy="92" r="16" fill="#FFFFFF" stroke="#1B1240" stroke-width="7"/>
+  <path d="M102 82 C104 70 112 62 122 60" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="128" cy="176" rx="14" ry="5" fill="#1B1240" opacity="0.3"/>
+</svg>

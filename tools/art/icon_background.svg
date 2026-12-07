@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432" width="432" height="432">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#3A1C8C"/>
+  <stop offset="0.5" stop-color="#8A2BC2"/>
+  <stop offset="1" stop-color="#FF4FA3"/>
+</linearGradient>
+<radialGradient id="bgLight" gradientUnits="userSpaceOnUse" cx="222" cy="250" r="260">
+  <stop offset="0" stop-color="#FF8AD8" stop-opacity="0.55"/>
+  <stop offset="0.5" stop-color="#C45BFF" stop-opacity="0.2"/>
+  <stop offset="1" stop-color="#C45BFF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<!-- Cubie Gates adaptive icon background -->
+<rect width="432" height="432" fill="url(#bgGrad)"/>
+<circle cx="222" cy="250" r="260" fill="url(#bgLight)"/>
+<circle cx="60" cy="70" r="54" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="380" cy="60" r="40" fill="#FFFFFF" opacity="0.07"/>
+<circle cx="40" cy="330" r="70" fill="#FFFFFF" opacity="0.06"/>
+<circle cx="392" cy="380" r="58" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="330" cy="150" r="22" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="96" cy="210" r="16" fill="#FFFFFF" opacity="0.1"/>
+<circle cx="250" cy="40" r="26" fill="#FFFFFF" opacity="0.06"/>
+<circle cx="180" cy="400" r="30" fill="#FFFFFF" opacity="0.07"/>
+<circle cx="222" cy="254" r="170" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.08"/>
+<circle cx="222" cy="254" r="210" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.06"/>
+<circle cx="222" cy="254" r="250" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.045"/>
+<path d="M48 131 C48.7 137.3 50.7 139.3 57 140 C50.7 140.7 48.7 142.7 48 149 C47.3 142.7 45.3 140.7 39 140 C45.3 139.3 47.3 137.3 48 131Z" fill="#FFFFFF" opacity="0.55"/>
+<path d="M390 202 C390.6 207.6 392.4 209.4 398 210 C392.4 210.6 390.6 212.4 390 218 C389.4 212.4 387.6 210.6 382 210 C387.6 209.4 389.4 207.6 390 202Z" fill="#FFFFFF" opacity="0.5"/>
+<path d="M86 373 C86.6 377.9 88.1 379.4 93 380 C88.1 380.6 86.6 382.1 86 387 C85.4 382.1 83.9 380.6 79 380 C83.9 379.4 85.4 377.9 86 373Z" fill="#FFFFFF" opacity="0.45"/>
+<path d="M350 19 C350.6 23.9 352.1 25.4 357 26 C352.1 26.6 350.6 28.1 350 33 C349.4 28.1 347.9 26.6 343 26 C347.9 25.4 349.4 23.9 350 19Z" fill="#FFFFFF" opacity="0.45"/>
+<path d="M26 34 C26.5 38.2 27.8 39.5 32 40 C27.8 40.5 26.5 41.8 26 46 C25.5 41.8 24.2 40.5 20 40 C24.2 39.5 25.5 38.2 26 34Z" fill="#FFFFFF" opacity="0.4"/>
+<path d="M410 314 C410.5 318.2 411.8 319.5 416 320 C411.8 320.5 410.5 321.8 410 326 C409.5 321.8 408.2 320.5 404 320 C408.2 319.5 409.5 318.2 410 314Z" fill="#FFFFFF" opacity="0.4"/>
+</svg>

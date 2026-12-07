@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4AE72"/>
+      <stop offset="0.5" stop-color="#C98A4B"/>
+      <stop offset="1" stop-color="#8A5A2B"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7682"/>
+      <stop offset="0.5" stop-color="#FF4D5E"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <path d="M111.6 130.1 L113.1 131.1 Q125.2 139.6 116.7 151.7 L69.7 218.9 Q61.2 231 49.1 222.5 L47.6 221.5 Q35.5 213 44 200.9 L91 133.7 Q99.5 121.6 111.6 130.1Z" fill="url(#wood)"/>
+    <path d="M104.1 48.1 L192.7 110.2 Q206.9 120.2 196.9 134.4 L177.9 161.6 Q167.9 175.9 153.6 165.9 L65.1 103.9 Q50.8 93.9 60.8 79.6 L79.8 52.4 Q89.8 38.1 104.1 48.1Z" fill="url(#red)"/>
+    <path d="M96.9 32.5 L105.5 38.5 Q116.2 46 108.7 56.7 L74.7 105.3 Q67.2 116 56.5 108.5 L47.9 102.5 Q37.2 95 44.7 84.3 L78.7 35.7 Q86.2 25 96.9 32.5Z" fill="url(#gold)"/>
+    <path d="M201.2 105.5 L209.8 111.5 Q220.5 119 213 129.7 L179 178.3 Q171.5 189 160.8 181.5 L152.2 175.5 Q141.5 168 149 157.3 L183 108.7 Q190.5 98 201.2 105.5Z" fill="url(#gold)"/>
+  </g>
+  <path d="M114.9 68.5 L169.9 107 Q173.8 109.7 171 113.7 Q168.3 117.6 164.4 114.8 L109.4 76.3 Q105.4 73.6 108.2 69.6 Q110.9 65.7 114.9 68.5Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M89.2 39.8 Q92.4 42.1 90.1 45.3 L65.6 80.3 Q63.4 83.5 60.2 81.2 Q56.9 79 59.2 75.8 L83.7 40.8 Q85.9 37.6 89.2 39.8Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M101.1 137.6 Q103.9 139.6 101.9 142.4 L66.9 192.4 Q64.9 195.3 62.1 193.3 Q59.2 191.3 61.2 188.4 L96.2 138.4 Q98.2 135.6 101.1 137.6Z" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M88.8 103.4 L145.9 143.4 Q148.8 145.4 146.8 148.3 Q144.8 151.2 141.9 149.2 L84.8 109.1 Q81.9 107.1 83.9 104.3 Q85.9 101.4 88.8 103.4Z" fill="#A01D2C" opacity="0.35"/>
+</svg>

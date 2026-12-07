@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B57CFF"/>
+      <stop offset="1" stop-color="#6B2FD6"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCD3F2"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8F1FF"/>
+      <stop offset="1" stop-color="#2EB8E6"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6B79"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB24D"/>
+      <stop offset="1" stop-color="#E07F0B"/>
+    </linearGradient>
+    <clipPath id="awn">
+      <path d="M34 66 H222 L234 104 V108 A21 21 0 0 1 192 108 A21 21 0 0 1 150 108 A21 21 0 0 1 108 108 A21 21 0 0 1 66 108 A21 21 0 0 1 24 108 V104Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <!-- building -->
+    <rect x="42" y="96" width="172" height="134" rx="12" fill="url(#wall)"/>
+    <!-- sign board -->
+    <rect x="46" y="22" width="164" height="50" rx="16" fill="url(#purple)"/>
+  </g>
+  <!-- awning stripes -->
+  <g clip-path="url(#awn)">
+    <rect x="20" y="60" width="220" height="80" fill="#FFFFFF"/>
+    <path d="M20 60 H66 V140 H20Z M108 60 H150 V140 H108Z M192 60 H240 V140 H192Z" fill="url(#red)"/>
+    <rect x="20" y="60" width="220" height="12" fill="#1B1240" opacity="0.15"/>
+  </g>
+  <path d="M34 66 H222 L234 104 V108 A21 21 0 0 1 192 108 A21 21 0 0 1 150 108 A21 21 0 0 1 108 108 A21 21 0 0 1 66 108 A21 21 0 0 1 24 108 V104Z" fill="none" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <g stroke="#1B1240" stroke-width="9" stroke-linejoin="round">
+    <!-- window -->
+    <rect x="62" y="146" width="70" height="54" rx="10" fill="url(#glass)"/>
+    <!-- door -->
+    <path d="M150 230 V160 Q150 148 162 148 H184 Q196 148 196 160 V230Z" fill="url(#door)"/>
+  </g>
+  <circle cx="186" cy="192" r="4.5" fill="#1B1240"/>
+  <!-- sign: tiny cubie-ish badge (no text) -->
+  <rect x="112" y="34" width="32" height="28" rx="9" fill="#FFD84D" stroke="#1B1240" stroke-width="5"/>
+  <circle cx="121" cy="47" r="3" fill="#1B1240"/>
+  <circle cx="135" cy="47" r="3" fill="#1B1240"/>
+  <circle cx="74" cy="47" r="7" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="182" cy="47" r="7" fill="#FFFFFF" opacity="0.85"/>
+  <!-- gloss -->
+  <rect x="58" y="29" width="60" height="9" rx="4.5" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M72 188 L100 156 M90 192 L112 168" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <rect x="52" y="120" width="10" height="70" rx="5" fill="#FFFFFF" opacity="0.6"/>
+</svg>

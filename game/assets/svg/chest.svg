@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="woodLid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B57A"/>
+      <stop offset="1" stop-color="#B57838"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98A4B"/>
+      <stop offset="1" stop-color="#8A5A2B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <clipPath id="lidC"><path d="M28 124 V96 C28 62 56 40 92 40 H164 C200 40 228 62 228 96 V124Z"/></clipPath>
+    <clipPath id="baseC"><rect x="28" y="118" width="200" height="110" rx="14"/></clipPath>
+  </defs>
+  <!-- base -->
+  <rect x="28" y="118" width="200" height="110" rx="14" fill="url(#wood)"/>
+  <g clip-path="url(#baseC)">
+    <path d="M28 178 H228" stroke="#6B4220" stroke-width="5" opacity="0.5"/>
+    <rect x="50" y="110" width="26" height="130" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+    <rect x="180" y="110" width="26" height="130" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+  </g>
+  <rect x="28" y="118" width="200" height="110" rx="14" fill="none" stroke="#1B1240" stroke-width="11"/>
+  <!-- lid -->
+  <path d="M28 124 V96 C28 62 56 40 92 40 H164 C200 40 228 62 228 96 V124Z" fill="url(#woodLid)"/>
+  <g clip-path="url(#lidC)">
+    <path d="M28 84 H228" stroke="#8A5A2B" stroke-width="5" opacity="0.45"/>
+    <rect x="50" y="30" width="26" height="100" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+    <rect x="180" y="30" width="26" height="100" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+  </g>
+  <path d="M28 124 V96 C28 62 56 40 92 40 H164 C200 40 228 62 228 96 V124Z" fill="none" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <!-- rim -->
+  <rect x="22" y="110" width="212" height="22" rx="9" fill="url(#gold)" stroke="#1B1240" stroke-width="9"/>
+  <!-- lock plate -->
+  <rect x="102" y="98" width="52" height="60" rx="14" fill="url(#gold)" stroke="#1B1240" stroke-width="9"/>
+  <path d="M128 114 A10 10 0 0 1 134 132 L136 144 H120 L122 132 A10 10 0 0 1 128 114Z" fill="#1B1240"/>
+  <!-- gloss -->
+  <path d="M44 92 C46 70 62 56 86 52 C96 50 98 60 90 62 C72 66 60 76 58 92 C56 102 42 102 44 92Z" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="30" y="114" width="40" height="6" rx="3" fill="#FFFFFF" opacity="0.7"/>
+  <rect x="108" y="104" width="18" height="6" rx="3" fill="#FFFFFF" opacity="0.7"/>
+</svg>

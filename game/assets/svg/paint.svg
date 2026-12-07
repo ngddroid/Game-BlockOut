@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6AA8FF"/>
+      <stop offset="0.5" stop-color="#3D8BFF"/>
+      <stop offset="1" stop-color="#2B5BD7"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9BE0"/>
+      <stop offset="0.5" stop-color="#FF6FCF"/>
+      <stop offset="1" stop-color="#E0399F"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A9CCFF"/>
+      <stop offset="1" stop-color="#5B9BFF"/>
+    </linearGradient>
+  </defs>
+  <!-- handle -->
+  <path d="M50 104 C50 26 206 26 206 104" fill="none" stroke="#1B1240" stroke-width="26" stroke-linecap="round"/>
+  <path d="M50 104 C50 26 206 26 206 104" fill="none" stroke="#C9D1E6" stroke-width="9" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M42 100 H214 L198 218 Q196 232 182 232 H74 Q60 232 58 218Z" fill="url(#blue)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <!-- rim + paint surface -->
+  <ellipse cx="128" cy="100" rx="90" ry="24" fill="url(#rim)" stroke="#1B1240" stroke-width="11"/>
+  <ellipse cx="128" cy="100" rx="70" ry="14" fill="#FF6FCF" stroke="#1B1240" stroke-width="5"/>
+  <!-- drips over the rim -->
+  <path d="M56 112 C88 128 168 128 200 112 L200 126 C200 134 192 136 190 130 C188 124 180 126 180 134 V156 C180 168 162 168 162 156 V138 C162 130 152 130 146 132 C136 134 124 134 116 132 V178 C116 192 96 192 96 178 V128 C84 126 72 122 64 118 V132 C64 142 52 142 54 132Z" fill="url(#pink)" stroke="#1B1240" stroke-width="7" stroke-linejoin="round"/>
+  <!-- gloss -->
+  <ellipse cx="104" cy="96" rx="22" ry="5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="100" y="140" width="6" height="32" rx="3" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M60 146 L70 214" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+  <path d="M66 94 C78 86 96 82 114 80" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+</svg>

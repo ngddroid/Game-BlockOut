@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="pink" gradientUnits="userSpaceOnUse" x1="0" y1="28" x2="0" y2="222">
+      <stop offset="0" stop-color="#FFA6E3"/>
+      <stop offset="0.5" stop-color="#FF6FCF"/>
+      <stop offset="1" stop-color="#D93AA6"/>
+    </linearGradient>
+  </defs>
+  <g id="note">
+    <g fill="#1B1240" stroke="#1B1240" stroke-width="22" stroke-linejoin="round">
+      <ellipse cx="80" cy="188" rx="38" ry="29" transform="rotate(-22 80 188)"/>
+      <ellipse cx="188" cy="166" rx="38" ry="29" transform="rotate(-22 188 166)"/>
+      <rect x="98" y="66" width="20" height="124"/>
+      <rect x="206" y="44" width="20" height="124"/>
+      <path d="M98 54 L226 30 V72 L98 96Z"/>
+    </g>
+    <g fill="url(#pink)">
+      <ellipse cx="80" cy="188" rx="38" ry="29" transform="rotate(-22 80 188)"/>
+      <ellipse cx="188" cy="166" rx="38" ry="29" transform="rotate(-22 188 166)"/>
+      <rect x="98" y="66" width="20" height="124"/>
+      <rect x="206" y="44" width="20" height="124"/>
+      <path d="M98 54 L226 30 V72 L98 96Z"/>
+    </g>
+  </g>
+  <path d="M108 66 L214 46" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="66" cy="178" rx="13" ry="7" transform="rotate(-22 66 178)" fill="#FFFFFF" opacity="0.6"/>
+  <ellipse cx="174" cy="156" rx="13" ry="7" transform="rotate(-22 174 156)" fill="#FFFFFF" opacity="0.6"/>
+</svg>

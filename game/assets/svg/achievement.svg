@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="goldIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFA21F"/>
+      <stop offset="1" stop-color="#FFD84D"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7682"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6AA8FF"/>
+      <stop offset="1" stop-color="#2B5BD7"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <path d="M206 22 H156 L106 118 L146 130Z" fill="url(#blue)"/>
+    <path d="M50 22 H100 L150 118 L110 130Z" fill="url(#red)"/>
+  </g>
+  <path d="M66 28 L120 120" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+  <path d="M190 28 L136 120" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+  <circle cx="128" cy="164" r="66" fill="url(#gold)" stroke="#1B1240" stroke-width="11"/>
+  <circle cx="128" cy="164" r="46" fill="url(#goldIn)" stroke="#E07F0B" stroke-width="6"/>
+  <path d="M131.7 143.3 L135.8 153.5 Q136.2 154.7 137.5 154.8 L148.4 155.5 Q158.4 156.1 150.7 162.5 L142.3 169.5 Q141.3 170.3 141.6 171.6 L144.3 182.2 Q146.8 191.9 138.3 186.5 L129.1 180.7 Q128 180 126.9 180.7 L117.7 186.5 Q109.2 191.9 111.7 182.2 L114.4 171.6 Q114.7 170.3 113.7 169.5 L105.3 162.5 Q97.6 156.1 107.6 155.5 L118.5 154.8 Q119.8 154.7 120.2 153.5 L124.3 143.3 Q128 134 131.7 143.3Z" fill="#E07F0B" transform="translate(0 4)"/>
+  <path d="M131.7 143.3 L135.8 153.5 Q136.2 154.7 137.5 154.8 L148.4 155.5 Q158.4 156.1 150.7 162.5 L142.3 169.5 Q141.3 170.3 141.6 171.6 L144.3 182.2 Q146.8 191.9 138.3 186.5 L129.1 180.7 Q128 180 126.9 180.7 L117.7 186.5 Q109.2 191.9 111.7 182.2 L114.4 171.6 Q114.7 170.3 113.7 169.5 L105.3 162.5 Q97.6 156.1 107.6 155.5 L118.5 154.8 Q119.8 154.7 120.2 153.5 L124.3 143.3 Q128 134 131.7 143.3Z" fill="#FFF6C2"/>
+  <path d="M74 156 C76 130 96 110 122 106 C132 105 132 115 124 116 C104 120 90 134 86 156 C84 166 72 166 74 156Z" fill="#FFFFFF" opacity="0.6"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF7B0" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#FFE466" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFD84D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glass" cx="0.42" cy="0.38" r="0.65">
+      <stop offset="0" stop-color="#FFFBD6"/>
+      <stop offset="0.45" stop-color="#FFE466"/>
+      <stop offset="1" stop-color="#FFB020"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4E9F7"/>
+      <stop offset="1" stop-color="#7C87A8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="112" r="108" fill="url(#halo)"/>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <rect x="108" y="208" width="40" height="24" rx="10" fill="#4A4E6B"/>
+    <rect x="90" y="176" width="76" height="42" rx="12" fill="url(#metal)"/>
+    <path d="M128 26 C176 26 206 60 206 100 C206 130 188 148 174 162 C166 170 164 176 164 182 H92 C92 176 90 170 82 162 C68 148 50 130 50 100 C50 60 80 26 128 26Z" fill="url(#glass)"/>
+  </g>
+  <path d="M96 198 H160" stroke="#7C87A8" stroke-width="6" stroke-linecap="round"/>
+  <!-- filament -->
+  <path d="M110 178 V150 C110 140 102 134 104 124 C106 114 120 116 120 126 C120 136 114 140 128 140 C142 140 136 136 136 126 C136 116 150 114 152 124 C154 134 146 140 146 150 V178" fill="none" stroke="#E07F0B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- gloss -->
+  <path d="M66 100 C66 70 86 48 114 42 C124 40 126 50 118 54 C96 62 82 78 80 100 C80 110 66 110 66 100Z" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="74" cy="122" r="7" fill="#FFFFFF" opacity="0.6"/>
+  <!-- sparkles -->
+  <g fill="#FFFFFF" stroke="#1B1240" stroke-width="5" stroke-linejoin="round">
+    <path d="M214 24 Q217 40 230 43 Q217 46 214 62 Q211 46 198 43 Q211 40 214 24Z"/>
+    <path d="M36 40 Q38 50 46 52 Q38 54 36 64 Q34 54 26 52 Q34 50 36 40Z"/>
+  </g>
+</svg>

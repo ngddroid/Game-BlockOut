@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF4D5E"/>
+      <stop offset="0.55" stop-color="#FF7A2E"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FFF6C2"/>
+    </linearGradient>
+  </defs>
+  <path d="M128 20 C146 54 196 76 208 132 C220 192 180 234 128 234 C76 234 36 198 46 140 C50 114 66 96 80 82 C84 102 92 116 106 122 C100 88 104 54 128 20Z" fill="url(#flame)" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M128 104 C142 130 174 148 172 184 C170 212 152 224 128 224 C104 224 86 210 86 186 C86 164 102 154 110 138 C114 148 120 154 128 156 C122 138 122 122 128 104Z" fill="url(#core)"/>
+  <ellipse cx="116" cy="198" rx="10" ry="14" fill="#FFFFFF" opacity="0.7"/>
+  <path d="M118 52 C124 68 140 82 152 94" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <path d="M62 150 C60 130 68 116 76 106" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+</svg>

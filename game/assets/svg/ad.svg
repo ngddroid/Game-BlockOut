@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B57CFF"/>
+      <stop offset="1" stop-color="#6B2FD6"/>
+    </linearGradient>
+    <clipPath id="barA"><rect x="28" y="94" width="200" height="34" rx="8"/></clipPath>
+    <clipPath id="barB"><rect x="28" y="56" width="190" height="34" rx="8"/></clipPath>
+  </defs>
+  <!-- board -->
+  <rect x="28" y="110" width="200" height="122" rx="20" fill="url(#purple)" stroke="#1B1240" stroke-width="11"/>
+  <!-- lower clapper bar -->
+  <rect x="28" y="94" width="200" height="34" rx="8" fill="#FFFFFF"/>
+  <g clip-path="url(#barA)">
+    <path d="M10 94 H32 L16 128 H-6Z M54 94 H76 L60 128 H38Z M98 94 H120 L104 128 H82Z M142 94 H164 L148 128 H126Z M186 94 H208 L192 128 H170Z M230 94 H252 L236 128 H214Z" fill="#2A1A5E"/>
+  </g>
+  <rect x="28" y="94" width="200" height="34" rx="8" fill="none" stroke="#1B1240" stroke-width="10"/>
+  <!-- top clapper stick, opened -->
+  <g transform="rotate(-12 34 92)">
+    <rect x="28" y="56" width="190" height="34" rx="8" fill="#FFFFFF"/>
+    <g clip-path="url(#barB)">
+      <path d="M10 56 H32 L16 90 H-6Z M54 56 H76 L60 90 H38Z M98 56 H120 L104 90 H82Z M142 56 H164 L148 90 H126Z M186 56 H208 L192 90 H170Z" fill="#2A1A5E"/>
+    </g>
+    <rect x="28" y="56" width="190" height="34" rx="8" fill="none" stroke="#1B1240" stroke-width="10"/>
+  </g>
+  <circle cx="38" cy="92" r="9" fill="#C9D1E6" stroke="#1B1240" stroke-width="6"/>
+  <!-- play -->
+  <path d="M118.8 146.1 L150 163.2 Q166 172 150 180.8 L118.8 197.9 Q104 206 104 189.1 L104 154.9 Q104 138 118.8 146.1Z" fill="#FFFFFF" stroke="#1B1240" stroke-width="8" stroke-linejoin="round"/>
+  <!-- gloss -->
+  <rect x="40" y="140" width="9" height="56" rx="4.5" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M40 218 H216" stroke="#4A1FA0" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+</svg>

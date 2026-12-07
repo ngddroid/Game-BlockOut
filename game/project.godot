@@ -1,0 +1,63 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Cubie Gates"
+config/description="Slide the jelly Cubies home through their matching portals."
+config/version="1.0.0"
+run/main_scene="res://scenes/boot/splash.tscn"
+run/max_fps=60
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.105882, 0.0705882, 0.25098, 1)
+boot_splash/show_image=false
+config/icon="res://assets/icon/icon_512.png"
+config/quit_on_go_back=false
+config/auto_accept_quit=false
+
+[autoload]
+
+Save="*res://autoload/game_state.gd"
+Levels="*res://autoload/level_db.gd"
+Audio="*res://autoload/audio_manager.gd"
+Haptics="*res://autoload/haptics.gd"
+Skins="*res://autoload/theme_manager.gd"
+Ads="*res://autoload/ad_service.gd"
+Router="*res://autoload/scene_router.gd"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/window_width_override=450
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+window/energy_saving/keep_screen_on=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cubie_webview/plugin.cfg")
+
+[gui]
+
+common/drop_mouse_on_gui_input_disabled=true
+theme/custom_font="res://assets/fonts/Fredoka.ttf"
+theme/default_font_antialiasing=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.105882, 0.0705882, 0.25098, 1)
+2d/snap/snap_2d_transforms_to_pixel=false

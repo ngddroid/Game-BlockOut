@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF7B0" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFE466" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD84D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lidIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A86C33"/>
+      <stop offset="1" stop-color="#6B4220"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D99A58"/>
+      <stop offset="1" stop-color="#8A5A2B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFF7B0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFF7B0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="baseC"><rect x="28" y="126" width="200" height="104" rx="14"/></clipPath>
+    <clipPath id="lidC"><path d="M44 124 L56 40 Q128 28 200 40 L212 124Z"/></clipPath>
+  </defs>
+  <circle cx="128" cy="108" r="104" fill="url(#halo)"/>
+  <!-- open lid (inside face) -->
+  <path d="M44 124 L56 40 Q128 28 200 40 L212 124Z" fill="url(#lidIn)"/>
+  <g clip-path="url(#lidC)">
+    <path d="M72 30 L64 130 M184 30 L192 130" stroke="#E0A030" stroke-width="16"/>
+    <path d="M50 84 H206" stroke="#5A3618" stroke-width="5" opacity="0.5"/>
+  </g>
+  <path d="M44 124 L56 40 Q128 28 200 40 L212 124Z" fill="none" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+  <!-- light beams -->
+  <path d="M84 110 L62 22 L98 22 L108 110Z M148 110 L158 22 L194 22 L172 110Z" fill="url(#beam)" opacity="0.6"/>
+  <!-- treasure pile -->
+  <g stroke="#1B1240" stroke-width="7" stroke-linejoin="round">
+    <circle cx="66" cy="116" r="22" fill="url(#gold)"/>
+    <circle cx="190" cy="116" r="22" fill="url(#gold)"/>
+    <circle cx="98" cy="98" r="24" fill="url(#gold)"/>
+    <circle cx="160" cy="96" r="24" fill="url(#gold)"/>
+    <path d="M128 50 L156 80 L128 112 L100 80Z" fill="#FF6FCF"/>
+    <circle cx="128" cy="114" r="24" fill="url(#gold)"/>
+  </g>
+  <path d="M128 56 L112 76 H140Z" fill="#FFFFFF" opacity="0.65"/>
+  <path d="M128 112 L100 80 H156Z" fill="#D93AA6" opacity="0.5"/>
+  <g fill="#E07F0B">
+    <circle cx="66" cy="116" r="10"/><circle cx="190" cy="116" r="10"/><circle cx="98" cy="98" r="11"/><circle cx="160" cy="96" r="11"/><circle cx="128" cy="114" r="11"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.8">
+    <circle cx="58" cy="108" r="4.5"/><circle cx="182" cy="108" r="4.5"/><circle cx="90" cy="90" r="4.5"/><circle cx="152" cy="88" r="4.5"/><circle cx="120" cy="106" r="4.5"/>
+  </g>
+  <!-- base -->
+  <rect x="28" y="126" width="200" height="104" rx="14" fill="url(#wood)"/>
+  <g clip-path="url(#baseC)">
+    <path d="M28 186 H228" stroke="#6B4220" stroke-width="5" opacity="0.5"/>
+    <rect x="50" y="120" width="26" height="120" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+    <rect x="180" y="120" width="26" height="120" fill="url(#gold)" stroke="#1B1240" stroke-width="7"/>
+  </g>
+  <rect x="28" y="126" width="200" height="104" rx="14" fill="none" stroke="#1B1240" stroke-width="11"/>
+  <rect x="22" y="122" width="212" height="22" rx="9" fill="url(#gold)" stroke="#1B1240" stroke-width="9"/>
+  <rect x="104" y="140" width="48" height="50" rx="13" fill="url(#gold)" stroke="#1B1240" stroke-width="9"/>
+  <path d="M128 152 A9 9 0 0 1 133 168 L135 178 H121 L123 168 A9 9 0 0 1 128 152Z" fill="#1B1240"/>
+  <rect x="30" y="126" width="40" height="6" rx="3" fill="#FFFFFF" opacity="0.7"/>
+  <!-- sparkles -->
+  <g fill="#FFFFFF" stroke="#1B1240" stroke-width="5" stroke-linejoin="round">
+    <path d="M214 22 Q217 38 230 41 Q217 44 214 60 Q211 44 198 41 Q211 38 214 22Z"/>
+    <path d="M34 36 Q36 46 44 48 Q36 50 34 60 Q32 50 24 48 Q32 46 34 36Z"/>
+  </g>
+</svg>

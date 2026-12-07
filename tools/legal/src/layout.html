@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- {{GENERATED_NOTICE}} -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1b1240">
+<meta name="format-detection" content="telephone=no">
+<title>{{PAGE_TITLE}} | {{GAME_NAME}}</title>
+<style>
+{{FONT_FACES}}
+{{STYLES}}
+</style>
+</head>
+<body>
+<div class="scene" aria-hidden="true">
+  <span class="bokeh b1"></span><span class="bokeh b2"></span><span class="bokeh b3"></span><span class="bokeh b4"></span>
+  <span class="bokeh b5"></span><span class="bokeh b6"></span><span class="bokeh b7"></span><span class="bokeh b8"></span>
+  <span class="cubie c1"><i></i></span><span class="cubie c2"><i></i></span><span class="cubie c3"><i></i></span><span class="cubie c4"><i></i></span>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="back-btn" type="button" data-action="back" aria-label="Back to the game">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <h1 class="title" data-text="{{PAGE_TITLE}}"><span>{{PAGE_TITLE}}</span></h1>
+  </div>
+</header>
+
+<main class="content">
+{{CONTENT}}
+  <div class="footer">
+    <button class="cta" type="button" data-action="back"><span>Got it!</span></button>
+    <p class="fineprint">&copy; {{COPYRIGHT_YEAR}} {{COMPANY_NAME}}. {{GAME_NAME}} is made by {{DEVELOPER_NAME}}.</p>
+  </div>
+</main>
+
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

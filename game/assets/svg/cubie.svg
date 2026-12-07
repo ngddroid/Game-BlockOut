@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7DB4FF"/>
+      <stop offset="0.45" stop-color="#3D8BFF"/>
+      <stop offset="1" stop-color="#2B5BD7"/>
+    </linearGradient>
+    <radialGradient id="jelly" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bodyC"><rect x="28" y="32" width="200" height="194" rx="60"/></clipPath>
+  </defs>
+  <rect x="28" y="32" width="200" height="194" rx="60" fill="url(#body)"/>
+  <g clip-path="url(#bodyC)">
+    <rect x="28" y="32" width="200" height="194" fill="url(#jelly)"/>
+    <ellipse cx="128" cy="262" rx="150" ry="62" fill="#1A3C9E" opacity="0.4"/>
+    <ellipse cx="128" cy="226" rx="70" ry="10" fill="#9CC4FF" opacity="0.5"/>
+  </g>
+  <rect x="28" y="32" width="200" height="194" rx="60" fill="none" stroke="#1B1240" stroke-width="11"/>
+  <!-- top gloss -->
+  <rect x="58" y="46" width="104" height="22" rx="11" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="180" cy="57" r="9" fill="#FFFFFF" opacity="0.55"/>
+  <rect x="40" y="84" width="11" height="52" rx="5.5" fill="#FFFFFF" opacity="0.4"/>
+  <!-- eyes -->
+  <g stroke="#1B1240" stroke-width="7">
+    <ellipse cx="92" cy="122" rx="27" ry="32" fill="#FFFFFF"/>
+    <ellipse cx="164" cy="122" rx="27" ry="32" fill="#FFFFFF"/>
+  </g>
+  <ellipse cx="96" cy="128" rx="17" ry="21" fill="#1B1240"/>
+  <ellipse cx="160" cy="128" rx="17" ry="21" fill="#1B1240"/>
+  <circle cx="103" cy="119" r="7.5" fill="#FFFFFF"/>
+  <circle cx="167" cy="119" r="7.5" fill="#FFFFFF"/>
+  <circle cx="90" cy="138" r="3.5" fill="#FFFFFF"/>
+  <circle cx="154" cy="138" r="3.5" fill="#FFFFFF"/>
+  <!-- blush + smile -->
+  <ellipse cx="56" cy="168" rx="15" ry="8" fill="#FF6FCF" opacity="0.6"/>
+  <ellipse cx="200" cy="168" rx="15" ry="8" fill="#FF6FCF" opacity="0.6"/>
+  <path d="M112 172 Q128 188 144 172" fill="none" stroke="#1B1240" stroke-width="8" stroke-linecap="round"/>
+</svg>

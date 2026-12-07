@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B57CFF"/>
+      <stop offset="1" stop-color="#6B2FD6"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8F1FF"/>
+      <stop offset="1" stop-color="#2EB8E6"/>
+    </linearGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="180">
+      <stop offset="0" stop-color="#FF9BE0"/>
+      <stop offset="1" stop-color="#E0399F"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 90 Q44 128 58 166 M198 90 Q212 128 198 166 M34 104 Q24 128 34 152 M222 104 Q232 128 222 152" stroke="#1B1240" stroke-width="28"/>
+    <path d="M58 90 Q44 128 58 166 M198 90 Q212 128 198 166 M34 104 Q24 128 34 152 M222 104 Q232 128 222 152" stroke="url(#wave)" stroke-width="10"/>
+  </g>
+  <rect x="80" y="24" width="96" height="208" rx="24" fill="url(#purple)" stroke="#1B1240" stroke-width="11"/>
+  <rect x="94" y="48" width="68" height="150" rx="10" fill="url(#screen)" stroke="#1B1240" stroke-width="6"/>
+  <rect x="114" y="33" width="28" height="7" rx="3.5" fill="#1B1240"/>
+  <circle cx="128" cy="215" r="7" fill="#1B1240" opacity="0.6"/>
+  <!-- tiny cubie on screen -->
+  <rect x="106" y="104" width="44" height="40" rx="13" fill="#FFD84D" stroke="#1B1240" stroke-width="5"/>
+  <circle cx="120" cy="122" r="4" fill="#1B1240"/>
+  <circle cx="136" cy="122" r="4" fill="#1B1240"/>
+  <path d="M122 132 Q128 137 134 132" fill="none" stroke="#1B1240" stroke-width="3" stroke-linecap="round"/>
+  <!-- gloss -->
+  <path d="M102 60 L102 100 M102 60 L126 60" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <rect x="86" y="44" width="7" height="60" rx="3.5" fill="#FFFFFF" opacity="0.45"/>
+</svg>

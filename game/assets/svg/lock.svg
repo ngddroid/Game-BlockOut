@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+  <!-- shackle -->
+  <path d="M82 124 V94 A46 46 0 0 1 174 94 V124" fill="none" stroke="#1B1240" stroke-width="40" stroke-linecap="round"/>
+  <path d="M82 124 V94 A46 46 0 0 1 174 94 V124" fill="none" stroke="#9AA4C2" stroke-width="20" stroke-linecap="round"/>
+  <path d="M78 100 A50 50 0 0 1 116 50" fill="none" stroke="#E9EDF8" stroke-width="7" stroke-linecap="round"/>
+  <!-- body -->
+  <rect x="42" y="110" width="172" height="124" rx="28" fill="url(#gold)" stroke="#1B1240" stroke-width="11"/>
+  <!-- keyhole -->
+  <path d="M128 144 A18 18 0 0 1 138 177 L142 202 Q143 208 137 208 H119 Q113 208 114 202 L118 177 A18 18 0 0 1 128 144Z" fill="#1B1240"/>
+  <!-- gloss -->
+  <rect x="58" y="124" width="64" height="11" rx="5.5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="56" y="146" width="11" height="40" rx="5.5" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M56 214 H200" stroke="#E5820C" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+</svg>

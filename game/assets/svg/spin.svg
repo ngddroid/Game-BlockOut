@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B57CFF"/>
+      <stop offset="1" stop-color="#6B2FD6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7682"/>
+      <stop offset="1" stop-color="#D62839"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B1240" stop-opacity="0.25"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="132" r="100" fill="url(#purple)" stroke="#1B1240" stroke-width="11"/>
+  <g stroke="#1B1240" stroke-width="4" stroke-linejoin="round">
+    <path d="M128 132 L96.6 56.2 A82 82 0 0 1 159.4 56.2Z" fill="#FF4D5E"/>
+    <path d="M128 132 L159.4 56.2 A82 82 0 0 1 203.8 100.6Z" fill="#FFD84D"/>
+    <path d="M128 132 L203.8 100.6 A82 82 0 0 1 203.8 163.4Z" fill="#3D8BFF"/>
+    <path d="M128 132 L203.8 163.4 A82 82 0 0 1 159.4 207.8Z" fill="#4CD964"/>
+    <path d="M128 132 L159.4 207.8 A82 82 0 0 1 96.6 207.8Z" fill="#FF6FCF"/>
+    <path d="M128 132 L96.6 207.8 A82 82 0 0 1 52.2 163.4Z" fill="#7FE9FF"/>
+    <path d="M128 132 L52.2 163.4 A82 82 0 0 1 52.2 100.6Z" fill="#FF9F1C"/>
+    <path d="M128 132 L52.2 100.6 A82 82 0 0 1 96.6 56.2Z" fill="#A35BFF"/>
+  </g>
+  <circle cx="128" cy="132" r="82" fill="url(#shine)" stroke="#1B1240" stroke-width="6"/>
+  <!-- rim bulbs -->
+  <g fill="#FFF3B0">
+    <circle cx="193.8" cy="66.2" r="5.5"/><circle cx="219" cy="132" r="5.5"/><circle cx="193.8" cy="197.8" r="5.5"/>
+    <circle cx="128" cy="223" r="5.5"/><circle cx="62.2" cy="197.8" r="5.5"/><circle cx="37" cy="132" r="5.5"/><circle cx="62.2" cy="66.2" r="5.5"/>
+  </g>
+  <!-- hub -->
+  <circle cx="128" cy="132" r="20" fill="url(#gold)" stroke="#1B1240" stroke-width="8"/>
+  <circle cx="122" cy="126" r="5" fill="#FFFFFF" opacity="0.8"/>
+  <!-- pointer -->
+  <path d="M106 22 H150 Q156 22 152 28 L132 60 Q128 66 124 60 L104 28 Q100 22 106 22Z" fill="url(#red)" stroke="#1B1240" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="114" y="29" width="14" height="6" rx="3" fill="#FFFFFF" opacity="0.7"/>
+  <!-- gloss -->
+  <path d="M52 108 C58 80 78 60 104 52" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+</svg>

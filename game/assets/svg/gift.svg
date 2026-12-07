@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9BE0"/>
+      <stop offset="0.45" stop-color="#FF6FCF"/>
+      <stop offset="1" stop-color="#D93AA6"/>
+    </linearGradient>
+    <linearGradient id="pinkLid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB3E8"/>
+      <stop offset="1" stop-color="#FF6FCF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="0.5" stop-color="#FFD84D"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1B1240" stroke-width="11" stroke-linejoin="round">
+    <!-- bow loops -->
+    <path d="M128 90 C98 94 50 86 46 58 C42 30 78 24 100 42 C114 54 124 72 128 90Z" fill="url(#gold)"/>
+    <path d="M128 90 C158 94 206 86 210 58 C214 30 178 24 156 42 C142 54 132 72 128 90Z" fill="url(#gold)"/>
+    <!-- box -->
+    <rect x="42" y="118" width="172" height="112" rx="14" fill="url(#pink)"/>
+    <!-- lid -->
+    <rect x="28" y="84" width="200" height="46" rx="14" fill="url(#pinkLid)"/>
+  </g>
+  <!-- ribbons -->
+  <rect x="110" y="135" width="36" height="90" fill="url(#gold)"/>
+  <path d="M110 135 V225 M146 135 V225" stroke="#1B1240" stroke-width="8"/>
+  <rect x="106" y="89" width="44" height="36" fill="url(#gold)"/>
+  <path d="M106 89 V125 M150 89 V125" stroke="#1B1240" stroke-width="8"/>
+  <!-- knot -->
+  <rect x="106" y="70" width="44" height="36" rx="13" fill="url(#gold)" stroke="#1B1240" stroke-width="10"/>
+  <!-- loop insides -->
+  <path d="M112 82 C98 70 82 62 70 62" fill="none" stroke="#E08A10" stroke-width="7" stroke-linecap="round"/>
+  <path d="M60 50 C66 42 76 40 84 44" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M144 82 C158 70 174 62 186 62" fill="none" stroke="#E08A10" stroke-width="7" stroke-linecap="round"/>
+  <!-- gloss -->
+  <rect x="40" y="93" width="56" height="10" rx="5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="54" y="140" width="12" height="54" rx="6" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="116" y="76" width="16" height="7" rx="3.5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="114" y="142" width="7" height="40" rx="3.5" fill="#FFFFFF" opacity="0.5"/>
+</svg>

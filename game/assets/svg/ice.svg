@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FF0FF"/>
+      <stop offset="1" stop-color="#4CCFF0"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5FD6F5"/>
+      <stop offset="1" stop-color="#2EB8E6"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2FDFF"/>
+      <stop offset="1" stop-color="#B8F3FF"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M135.2 23.6 L219.2 65.6 Q228 70 228 79.9 L228 170.1 Q228 180 219.2 184.4 L135.2 226.4 Q128 230 120.8 226.4 L36.8 184.4 Q28 180 28 170.1 L28 79.9 Q28 70 36.8 65.6 L120.8 23.6 Q128 20 135.2 23.6Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#hex)">
+    <rect x="0" y="0" width="256" height="256" fill="url(#left)"/>
+    <path d="M128 120 L240 64 V240 H128Z" fill="url(#right)"/>
+    <path d="M128 10 L240 66 L128 122 L16 66Z" fill="url(#top)"/>
+    <!-- glassy inner edges -->
+    <path d="M28 70 L128 120 L228 70 M128 120 V232" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" opacity="0.85"/>
+    <!-- streaks -->
+    <path d="M46 112 L46 150 M62 120 L62 140" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+    <path d="M80 62 L118 44" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+    <!-- bubbles -->
+    <g fill="#FFFFFF" opacity="0.75">
+      <circle cx="160" cy="186" r="7"/><circle cx="178" cy="200" r="4.5"/><circle cx="92" cy="186" r="5"/><circle cx="76" cy="168" r="3.5"/>
+    </g>
+    <!-- crack -->
+    <path d="M210 96 L196 112 L204 122 L190 140" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  </g>
+  <path d="M135.2 23.6 L219.2 65.6 Q228 70 228 79.9 L228 170.1 Q228 180 219.2 184.4 L135.2 226.4 Q128 230 120.8 226.4 L36.8 184.4 Q28 180 28 170.1 L28 79.9 Q28 70 36.8 65.6 L120.8 23.6 Q128 20 135.2 23.6Z" fill="none" stroke="#1B1240" stroke-width="11" stroke-linejoin="round"/>
+</svg>
